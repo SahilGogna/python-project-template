@@ -1,0 +1,9 @@
+__pycache__/
+.venv/
+env/
+*.pyc
+.DS_Store
+.env
+# Ignore data contents but keep folder
+/data/*
+!/data/.gitkeep
